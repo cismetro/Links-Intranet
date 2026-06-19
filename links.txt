@@ -1,0 +1,44 @@
+LINKS INTRANET ATUALMENTE... 
+
+A - Almoxarifado
+https://cosmopolis.sp.gov.br/almoxarifadosaude/
+
+
+AT - Atende TI 
+https://atendeti.netlify.app/
+
+
+Cpncp - Consulta PNCP
+https://pncpbuscaritens.netlify.app/
+
+
+F - Farmácia
+https://esus.cosmopolis.sp.gov.br/farmacia
+
+
+PC - Painel de Chamadas
+http://187.63.32.14:8022/login
+
+
+SCP - Sistema de Controle Patrimonial
+http://192.168.76.172:5050/auth/login
+
+
+SS - Sistema de Saúde
+http://192.168.61.154:8025
+
+
+STP - Sistema de Transporte de Pacientes
+http://192.168.76.172:5020/login
+
+
+Z - Zoonoses
+https://zoonosescosmopolis.duckdns.org:8448
+
+
+STID  - Sistema de Trâmite Interno de Documentos 
+http://127.0.0.1:5011/auth/login
+
+
+My Drive - O drive da Secretaria
+https://esus.cosmopolis.sp.gov.br/drive/auth/login
