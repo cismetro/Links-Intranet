@@ -1,7 +1,7 @@
 LINKS INTRANET ATUALMENTE... 
 
 A - Almoxarifado
-https://cosmopolis.sp.gov.br/almoxarifadosaude/
+https://esus.cosmopolis.sp.gov.br/almoxarifado
 
 
 AT - Atende TI 
